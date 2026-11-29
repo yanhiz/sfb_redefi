@@ -56,7 +56,7 @@ We welcome original, unpublished work for **20-minute talks, followed by 10 minu
 <ul class="workshop-speakers">
   <li><h3>Marta Ruda</h3><p>Jagiellonian University</p></li>
   <li><h3>Pedro Guijarro-Fuentes</h3><p>Universitat de les Illes Balears</p></li>
-  <li><h3>Vladimir Buskin</h3><p>KU Eichstätt</p></li>
+  <li><h3>Vladimir Buskin</h3><p>KU Eichstätt-Ingolstadt</p></li>
 </ul>
 ```
 
