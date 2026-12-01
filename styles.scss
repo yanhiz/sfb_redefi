@@ -968,6 +968,7 @@ footer.footer {
   margin: 2rem auto 4rem auto;
 }
 
+
 /* Event card */
 
 .event-card {
@@ -1057,6 +1058,9 @@ footer.footer {
 
  .event-summary {
   min-width: 0;
+  a {
+    font-weight: bold;
+  }
 }
 
  .event-type {
@@ -1112,7 +1116,7 @@ footer.footer {
 
 /* Past events */
 
- .past-events .event-card {
+.past-events .event-card {
   border-color: $secondary-gray;
   background-color: #F7F7F7;
 }

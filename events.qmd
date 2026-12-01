@@ -16,7 +16,6 @@ toc: false
 library(tidyverse)
 library(readxl)
 
-
 # source("./mailing/mailing.R", local = knitr::knit_global())
 # send_newsletter()
 
